@@ -1,0 +1,140 @@
+.ai-float-btn {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  height: 48px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  z-index: 9999;
+}
+
+.ai-float-btn:hover {
+  background: #1e4fd7;
+}
+
+.ai-float-text {
+  font-size: 14px;
+}
+
+/* Popup */
+.ai-popup {
+  position: fixed;
+  right: 22px;
+  bottom: 80px;
+  width: 360px;
+  height: 460px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+  overflow: hidden;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-popup-header {
+  padding: 14px 14px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ai-popup-title {
+  font-weight: 800;
+  font-size: 15px;
+  color: #111;
+}
+
+.ai-popup-sub {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.ai-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ai-popup-body {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: #fafafa;
+}
+
+.ai-msg {
+  max-width: 85%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.ai-msg-bot {
+  background: #fff;
+  border: 1px solid #eee;
+}
+
+.ai-popup-footer {
+  padding: 12px;
+  border-top: 1px solid #eee;
+  display: flex;
+  gap: 10px;
+  background: #fff;
+}
+
+.ai-input {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+}
+
+.ai-send {
+  border: none;
+  border-radius: 10px;
+  padding: 0 14px;
+  background: #111;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ai-msg-user { align-self: flex-end; background: #eef2ff; }
+.ai-msg-bot { align-self: flex-start; background: #f6f6f6; }
+
+.ai-preview-card {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ai-preview-title { font-weight: 700; margin-bottom: 6px; }
+.ai-preview-body { font-size: 13px; margin-bottom: 8px; }
+.ai-preview-meta { font-size: 12px; color: #666; margin-bottom: 10px; }
+
+.ai-create {
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: #16a34a;
+  color: #fff;
+  cursor: pointer;
+}

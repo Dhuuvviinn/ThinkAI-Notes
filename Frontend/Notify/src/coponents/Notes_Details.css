@@ -1,0 +1,73 @@
+.note-details-single {
+  width: min(900px, 92%);
+  margin: 24px auto;
+}
+
+.detail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.back-btn {
+  border: 1px solid #e6e6e6;
+  background: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.badge {
+  border: 1px solid #e6e6e6;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.detail-card {
+  border: 1px solid #eee;
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.detail-title {
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+.detail-date {
+  margin: 0 0 16px;
+  color: #7a7a7a;
+  font-size: 13px;
+}
+
+.detail-body {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  color: #222;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.icon-btn {
+  border: 1px solid #e6e6e6;
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.icon-btn.danger {
+  border-color: #ffd2d2;
+  background: #fff5f5;
+}
