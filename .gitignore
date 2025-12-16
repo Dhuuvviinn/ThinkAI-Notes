@@ -1,0 +1,7 @@
+.env
+.env.*
+Backend/.env
+Backend/env/
+db.sqlite3
+Frontend/**/node_modules/
+node_modules/
